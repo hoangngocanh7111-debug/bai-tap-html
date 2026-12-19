@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kỷ Yếu 12A8 - Hoàng Ngọc Anh</title>
+    <!-- Nạp Google Fonts tiếng Việt: Bitter cho tiêu đề ký sự du lịch, Be Vietnam Pro cho nội dung -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bitter:ital,wght@0,600;0,700;1,500&subset=vietnamese&display=swap" rel="stylesheet">
+
+    <style>
+        /* Tông sắc tím oải hương Đà Lạt, xanh thông cao nguyên và nền kem sương sớm ấm áp */
+        body {
+            font-family: 'Be Vietnam Pro', Arial, sans-serif;
+            background: linear-gradient(180deg, #fbf9f5 0%, #f4effa 55%, #eef5f0 100%);
+            color: #2b2638;
+            margin: 0;
+            padding: 0;
+            line-height: 1.65;
+        }
+
+        /* Đầu trang mang sắc tím hoa ban/oải hương pha xanh thông phố núi */
+        header {
+            background: linear-gradient(135deg, #6d4c82 0%, #8b6aa3 52%, #2f5d50 100%);
+            color: #fffdf9;
+            text-align: center;
+            padding: 36px 16px 30px 16px;
+            border-bottom: 4px solid #c79ad6;
+        }
+
+        header h1 {
+            font-family: 'Bitter', Georgia, serif;
+            font-size: 2.3em;
+            font-weight: 700;
+            color: #fffdf9;
+            margin: 0 0 10px 0;
+            letter-spacing: 0.3px;
+            text-shadow: 1px 2px 6px rgba(34, 26, 54, 0.28);
+        }
+
+        header p {
+            margin: 0 auto;
+            max-width: 750px;
+            font-size: 1.01em;
+            font-weight: 500;
+            color: #f5effc;
+        }
+
+        /* Thanh điều hướng 5 phần */
+        nav {
+            background: linear-gradient(90deg, #ede5f7 0%, #e5efe9 50%, #ede5f7 100%);
+            text-align: center;
+            padding: 10px 8px;
+            border-bottom: 2px solid #c3b2db;
+        }
+
+        nav a {
+            color: #4a3c73;
+            text-decoration: none;
+            font-weight: 700;
+            margin: 0 10px;
+            display: inline-block;
+            padding: 4px 8px;
+        }
+
+        nav a:hover {
+            color: #2f5947;
+            text-decoration: underline;
+        }
+
+        /* Emote xoay nghiêng nhẹ nhàng và sticker góc thẻ */
+        .emote-nghieng-trai {
+            display: inline-block;
+            transform: rotate(-8deg);
+            margin-right: 4px;
+        }
+
+        .emote-nghieng-phai {
+            display: inline-block;
+            transform: rotate(7deg);
+            margin-left: 4px;
+        }
+
+        .sticker-goc {
+            float: right;
+            background-color: #f4effa;
+            border: 1.5px dashed #715ca6;
+            color: #4f3f7d;
+            font-size: 0.84em;
+            font-weight: 700;
+            padding: 3px 11px;
+            border-radius: 14px;
+            transform: rotate(3.5deg);
+        }
+
+        /* Khung nội dung chính */
+        main {
+            max-width: 960px;
+            margin: 22px auto;
+            padding: 0 16px;
+        }
+
+        section {
+            background-color: #fffdf9;
+            border: 1.5px solid #c9bae0;
+            border-radius: 12px;
+            padding: 22px 24px;
+            margin-bottom: 22px;
+        }
+
+        h2 {
+            font-family: 'Bitter', Georgia, serif;
+            font-weight: 700;
+            color: #5b4b8a;
+            border-bottom: 2px solid #e6def2;
+            padding-bottom: 8px;
+            margin-top: 0;
+            font-size: 1.48em;
+        }
+
+        h3 {
+            color: #3d6b57;
+            margin-bottom: 8px;
+            font-size: 1.06em;
+        }
+
+        ul, ol {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 7px;
+        }
+
+        /* Phần 1: Bảng thông tin cá nhân chuẩn Tin học 12 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            background-color: #ffffff;
+            border-color: #c3b2db;
+        }
+
+        th {
+            background-color: #5b4b8a;
+            color: #fffdf9;
+            text-align: left;
+            font-weight: 700;
+        }
+
+        tr:nth-child(even) td {
+            background-color: #f7f3fc;
+        }
+
+        td {
+            color: #2b2638;
+        }
+
+        /* Phần 2: Thẻ kết nối Facebook */
+        .social-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .social-card {
+            flex: 1 1 280px;
+            background: linear-gradient(180deg, #faf7fd 0%, #f1f7f3 100%);
+            border: 1.5px solid #c3b2db;
+            border-radius: 10px;
+            padding: 14px 16px;
+            box-sizing: border-box;
+        }
+
+        .social-card strong {
+            display: block;
+            color: #4f3f7d;
+            margin-bottom: 4px;
+            font-size: 1.02em;
+        }
+
+        .social-card span {
+            display: block;
+            font-size: 0.92em;
+            color: #4a4559;
+            margin-bottom: 8px;
+        }
+
+        a.ext-link {
+            color: #3d6b57;
+            font-weight: 700;
+            word-break: break-all;
+            text-decoration: underline;
+        }
+
+        a.ext-link:hover {
+            color: #5b4b8a;
+        }
+
+        /* Phần 3: Lưới thẻ sở thích & định hướng */
+        .hobby-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .hobby-card {
+            flex: 1 1 260px;
+            background-color: #fbf9f5;
+            border: 1.5px solid #b5cfc0;
+            border-radius: 10px;
+            padding: 14px 16px;
+            box-sizing: border-box;
+        }
+
+        /* Phần 4: Góc ảnh kỷ niệm 12A8 (3 khung chọn ảnh cục bộ, không có nút tải file HTML) */
+        .gallery-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            justify-content: center;
+            margin-top: 16px;
+        }
+
+        .photo-item {
+            width: 300px;
+            background: linear-gradient(180deg, #fffdf9 0%, #f4effa 100%);
+            border: 1.5px solid #c3b2db;
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .photo-item img {
+            display: block;
+            width: 300px;
+            max-width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border: 1px solid #b5cfc0;
+            border-radius: 6px;
+            margin: 0 auto 8px auto;
+            background-color: #f4effa;
+        }
+
+        .photo-item p {
+            margin: 0 0 8px 0;
+            font-size: 0.93em;
+            color: #4a3c73;
+            font-weight: 700;
+        }
+
+        .photo-item input[type="file"] {
+            width: 100%;
+            font-size: 0.85em;
+            color: #2b2638;
+            background-color: #ffffff;
+            border: 1px dashed #3d6b57;
+            padding: 5px;
+            border-radius: 6px;
+            box-sizing: border-box;
+            cursor: pointer;
+        }
+
+        /* Phần 5: Lưu bút gửi Ngọc Anh */
+        .goi-y-luu-but {
+            background-color: #f3f7f4;
+            border-left: 4px solid #3d6b57;
+            border-top: 1px solid #c3d9cc;
+            border-right: 1px solid #c3d9cc;
+            border-bottom: 1px solid #c3d9cc;
+            padding: 10px 14px;
+            border-radius: 6px;
+            margin-bottom: 14px;
+            font-size: 0.93em;
+        }
+
+        .goi-y-luu-but ul {
+            margin: 6px 0 0 0;
+            padding-left: 20px;
+        }
+
+        .hang-nut-goi-y {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .nut-goi-y {
+            background-color: #ffffff;
+            color: #3d6b57;
+            border: 1px solid #7aa68f;
+            border-radius: 6px;
+            padding: 5px 10px;
+            font-family: inherit;
+            font-size: 0.85em;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .nut-goi-y:hover {
+            background-color: #e6f2eb;
+        }
+
+        form p {
+            margin-bottom: 12px;
+        }
+
+        input[type="text"],
+        textarea {
+            width: 100%;
+            max-width: 540px;
+            padding: 8px 10px;
+            border: 1.5px solid #c3b2db;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 0.96em;
+            box-sizing: border-box;
+            background-color: #ffffff;
+            color: #2b2638;
+        }
+
+        input[type="submit"] {
+            background: linear-gradient(135deg, #5b4b8a 0%, #3d6b57 100%);
+            color: #fffdf9;
+            border: 1.5px solid #433569;
+            padding: 9px 18px;
+            font-family: inherit;
+            font-weight: 700;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background: linear-gradient(135deg, #4a3c73 0%, #2f5444 100%);
+        }
+
+        input[type="reset"] {
+            background-color: #f4effa;
+            color: #4f3f7d;
+            border: 1.5px solid #c3b2db;
+            padding: 9px 16px;
+            font-family: inherit;
+            font-weight: 700;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-left: 8px;
+        }
+
+        #thong-bao-luu-but {
+            margin-top: 10px;
+            font-weight: 700;
+            color: #b5384b;
+        }
+
+        #danh-sach-luu-but {
+            margin-top: 14px;
+        }
+
+        .muc-luu-but {
+            padding: 11px 14px;
+            margin-bottom: 10px;
+            background: linear-gradient(180deg, #fffdf9 0%, #f5f1fa 100%);
+            border-left: 4px solid #715ca6;
+            border-top: 1px solid #c9bae0;
+            border-right: 1px solid #c9bae0;
+            border-bottom: 1px solid #c9bae0;
+            border-radius: 6px;
+        }
+
+        .muc-luu-but .tieu-de-nguoi-gui {
+            color: #4f3f7d;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        /* Chân trang */
+        footer {
+            background: linear-gradient(135deg, #5b4b8a 0%, #3d6b57 100%);
+            color: #fffdf9;
+            text-align: center;
+            padding: 18px;
+            border-top: 4px solid #c79ad6;
+            margin-top: 28px;
+            font-size: 0.95em;
+            font-weight: 600;
+        }
+
+        @media (max-width: 600px) {
+            .sticker-goc {
+                float: none;
+                display: inline-block;
+                margin-bottom: 8px;
+            }
+            header h1 {
+                font-size: 1.85em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Phần đầu trang mộc mạc, gọn gàng -->
+    <header id="phan-1">
+        <h1><span class="emote-nghieng-trai">🌲</span> Kỷ Yếu 12A8 - Hoàng Ngọc Anh <span class="emote-nghieng-phai">🧭</span></h1>
+        <p>“Thanh xuân như một chuyến đi dài đầy giai điệu: có hương vị món ngon bên bạn bè, có những tập audio dịu êm và giấc mơ Du lịch giữa đồi thông Đà Lạt.”</p>
+    </header>
+
+    <!-- Thanh điều hướng 5 phần -->
+    <nav>
+        <a href="#phan-1">1. Thông tin cá nhân</a>
+        <a href="#phan-2">2. Kết nối mạng xã hội</a>
+        <a href="#phan-3">3. Sở thích &amp; Định hướng</a>
+        <a href="#phan-4">4. Góc ảnh kỷ niệm 12A8</a>
+        <a href="#phan-5">5. Lưu bút gửi Ngọc Anh</a>
+    </nav>
+
+    <main>
+        <!-- Phần 1: Thông tin cá nhân -->
+        <section>
+            <span class="sticker-goc">12A8 • Du Lịch ĐL 🧭</span>
+            <h2><span class="emote-nghieng-trai">✨</span> 1. Thông Tin Cá Nhân</h2>
+            <p>Xin chào thầy cô và các bạn lớp 12A8! Mình là Hoàng Ngọc Anh, sinh ngày 07/04/2009. Những ngày cuối cấp của mình luôn đầy ắp tiếng cười bên hội bạn thân, những buổi khám phá ẩm thực, những tối thư giãn nghe audio và nghe nhạc. Hiện tại mình đang dồn sức ôn luyện tổ hợp <strong>C04 (Toán – Ngữ văn – Địa lí)</strong> để hiện thực hóa nguyện vọng theo học <strong>Ngành Du lịch tại Trường Đại học Đà Lạt</strong>.</p>
+            <div class="anh-ca-nhan"> 
+           <!-- Khung ảnh đã ép kích thước gọn gàng -->
+           <div class="anh-ca-nhan" style="width: 100%; text-align: center; margin: 15px 0;">
+           <img src="https://i.postimg.cc/Gmtx0yLb/anhhna.png" alt="Ảnh Hoàng Ngọc Anh" 
+           style="max-width: 100%; max-height: 300px; width: auto; height: auto; border-radius: 15px; object-fit: cover;">
+           </div>
+            <table border="1" cellpadding="10" cellspacing="0">
+                <tr>
+                    <th>Mục thông tin</th>
+                    <th>Nội dung chi tiết</th>
+                </tr>
+                <tr>
+                    <td>Họ và tên</td>
+                    <td>Hoàng Ngọc Anh</td>
+                </tr>
+                <tr>
+                    <td>Lớp</td>
+                    <td>12A8</td>
+                </tr>
+                <tr>
+                    <td>Ngày sinh</td>
+                    <td>07/04/2009</td>
+                </tr>
+                <tr>
+                    <td>Sở thích</td>
+                    <td>Ăn uống, nghe audio, nghe nhạc</td>
+                </tr>
+                <tr>
+                    <td>Khối thi</td>
+                    <td>C04 (Toán – Ngữ văn – Địa lí)</td>
+                </tr>
+                <tr>
+                    <td>Ngành &amp; Trường nguyện vọng</td>
+                    <td>Ngành Du lịch – Trường Đại học Đà Lạt</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Phần 2: Kết nối & Mạng xã hội -->
+        <section id="phan-2">
+            <span class="sticker-goc">Kết Nối 💌</span>
+            <h2><span class="emote-nghieng-phai">💌</span> 2. Kết Nối &amp; Mạng Xã Hội</h2>
+
+            <div class="social-grid">
+                <div class="social-card">
+                    <strong><span class="emote-nghieng-trai">🌲</span> Trang Facebook 1 — Hoàng Ngọc Anh</strong>
+                    <span>Nơi lưu giữ kỷ niệm lớp 12A8 và những góc nhỏ phố núi Đà Lạt.</span>
+                    <a class="ext-link" href="https://www.facebook.com/ngoc.anh.762277" target="_blank" rel="noopener noreferrer">https://www.facebook.com/ngoc.anh.762277</a>
+                </div>
+
+                <div class="social-card">
+                    <strong><span class="emote-nghieng-phai">🍰</span> Trang Facebook 2 — Góc Chia Sẻ &amp; Bạn Bè</strong>
+                    <span>Kết nối lâu dài, chia sẻ địa điểm ăn ngon và hành trình sinh viên.</span>
+                    <a class="ext-link" href="https://www.facebook.com/tran.gia.han.983839" target="_blank" rel="noopener noreferrer">https://www.facebook.com/tran.gia.han.983839</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phần 3: Sở thích & Định hướng tương lai -->
+        <section id="phan-3">
+            <span class="sticker-goc">Ẩm Thực • Audio • C04 🍰</span>
+            <h2><span class="emote-nghieng-trai">🧭</span> 3. Sở Thích &amp; Định Hướng Tương Lai</h2>
+            
+
+            <div class="hobby-grid">
+                <div class="hobby-card">
+                    <h3><span class="emote-nghieng-trai">🍰</span> Khám phá ăn uống</h3>
+                    <ul>
+                        <li>Thích cùng bạn bè thưởng thức các món ăn vặt, bánh ngọt và đặc sản địa phương sau giờ học.</li>
+                        <li>Tin rằng ẩm thực chính là một nét văn hóa thú vị gắn liền với nghề du lịch.</li>
+                    </ul>
+                </div>
+
+                <div class="hobby-card">
+                    <h3><span class="emote-nghieng-phai">🎧</span> Nghe audio &amp; nghe nhạc</h3>
+                    <ul>
+                        <li>Thường bật podcast, truyện audio hoặc nhạc nhẹ nhàng để thư giãn sau những giờ giải Toán, viết Văn.</li>
+                        <li>Giúp nuôi dưỡng khả năng lắng nghe, cảm nhận câu chuyện và giữ tâm trạng luôn tích cực.</li>
+                    </ul>
+                </div>
+
+                <div class="hobby-card">
+                    <h3><span class="emote-nghieng-trai">🌲</span> Khối C04 &amp; Ngành Du lịch ĐH Đà Lạt</h3>
+                    <ol>
+                        <li>Ôn luyện chắc chắn ba môn khối <strong>C04 (Toán – Ngữ văn – Địa lí)</strong> để hiểu sâu kiến thức tự nhiên, văn hóa và vùng miền.</li>
+                        <li>Phấn đấu trở thành sinh viên <strong>Ngành Du lịch – Trường Đại học Đà Lạt</strong>, hướng tới nghề hướng dẫn viên và chuyên viên du lịch năng động.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phần 4: Góc ảnh kỷ niệm thanh xuân (3 khung chọn ảnh cục bộ, không có nút tải file HTML) -->
+        <section id="phan-4">
+            <span class="sticker-goc">Kỷ Niệm 12A8 ✨</span>
+            <h2><span class="emote-nghieng-phai">✨</span> 4. Góc Ảnh Kỷ Niệm tuổi thanh xuân</h2>
+
+            <div class="gallery-row">
+                <div class="photo-item">
+                    <img id="anh-ngoc-anh-1" width="300" alt="Khoảnh khắc lớp 12A8" src="https://i.postimg.cc/bwp41LRN/12a8.png">
+                    <p><span class="emote-nghieng-trai">✨</span> 1. Kỷ niệm rạng rỡ cùng lớp 12A8</p>
+                </div>
+
+                <div class="photo-item">
+                    <img id="anh-ngoc-anh-2" width="300" alt="Hội ăn uống và nghe nhạc chill" src="https://i.postimg.cc/yN5fpT0Y/anuong.png">
+                    <p><span class="emote-nghieng-phai">🍰</span> 2. Những buổi ăn uống &amp; nghe nhạc</p>
+                </div>
+
+                <div class="photo-item">
+                    <img id="anh-ngoc-anh-3" width="300" alt="Ước mơ Ngành Du lịch - Đại học Đà Lạt" src="https://i.postimg.cc/rpdj4t3Z/dulich.png">
+                    <p><span class="emote-nghieng-trai">🌲</span> 3. Ước mơ Ngành Du lịch – ĐH Đà Lạt</p>
+                </div>
+                				
+			    <div class="photo-item">
+                   <video width="300" controls>
+                   <source src="https://files.catbox.moe/1134dr.mp4" type="video/mp4">
+                   </video>
+                    <p><span class="emote-nghieng-phai">🎬</span> Những người bạn cũ cấp 2 </p>
+                </div>
+			</div>	
+        </section>
+		
+        <!-- Phần 5: Lưu bút gửi Ngọc Anh -->
+        <section id="phan-5">
+            <span class="sticker-goc">Gửi Ngọc Anh 💌</span>
+            <h2><span class="emote-nghieng-trai">💌</span> 5. Lưu Bút Gửi Ngọc Anh</h2>
+            <p>Viết vài dòng lưu bút gửi tui nhé! Bạn không được để trống </p>
+
+            <div class="goi-y-luu-but">
+                <strong><span class="emote-nghieng-phai">🧭</span></strong>
+                <ul>
+                    <li><em> (Du lịch Đà Lạt):</em> Chúc Ngọc Anh sớm trở thành sinh viên Ngành Du lịch Trường Đại học Đà Lạt và dẫn tụi mình đi khám phá khắp phố núi nhé!</li>
+                    <li><em> (Ăn uống &amp; Âm nhạc):</em> Mong Ngọc Anh lúc nào cũng tìm được thật nhiều quán ngon, nghe thật nhiều bản audio hay và giữ nụ cười tươi tắn như ở 12A8!</li>
+                    <li><em> (Kỳ thi C04):</em> Chúc cô bạn khối C04 ôn luyện Toán – Văn – Địa thật suôn sẻ, tự tin vượt vũ môn với điểm số thật cao!</li>
+                </ul>
+                <div class="hang-nut-goi-y">
+                    <button type="button" class="nut-goi-y" onclick="chenGoiY(0)">Xem gợi ý 1 (Du lịch ĐL)</button>
+                    <button type="button" class="nut-goi-y" onclick="chenGoiY(1)">Xem gợi ý 2 (Ăn uống &amp; Audio)</button>
+                    <button type="button" class="nut-goi-y" onclick="chenGoiY(2)">Xem gợi ý 3 (Khối C04)</button>
+                </div>
+            </div>
+
+            <form id="form-luu-but" novalidate>
+                <p>
+                    <label for="ten-nguoi-gui"><strong>Tên người gửi:</strong></label><br>
+                    <input type="text" id="ten-nguoi-gui" name="tenNguoiGui" placeholder="Nhập họ tên hoặc biệt danh của bạn..." required>
+                </p>
+
+                <p>
+                    <label for="loi-chuc"><strong>Lời chúc:</strong></label><br>
+                    <textarea id="loi-chuc" name="loiChuc" rows="4" placeholder="Viết lời chúc của riêng bạn dành cho Hoàng Ngọc Anh..." required></textarea>
+                </p>
+
+                <p>
+                    <input type="submit" value="Gửi lưu bút">
+                    <input type="reset" value="Nhập lại">
+                </p>
+            </form>
+
+            <div id="thong-bao-luu-but"></div>
+
+            <!-- Lời chúc mẫu sẵn từ bạn bè 12A8 -->
+            <div id="danh-sach-luu-but">
+                <div class="muc-luu-but">
+                    <div class="tieu-de-nguoi-gui">🌲 Yến Nhi — Bạn cùng bàn 12A8</div>
+                    <div>Nhớ những giờ ra chơi hai đứa vừa chia nhau đồ ăn vặt vừa dò bài Địa lí khối C04! Chúc Ngọc Anh đỗ thẳng Ngành Du lịch – Trường Đại học Đà Lạt nha!</div>
+                </div>
+
+                <div class="muc-luu-but">
+                    <div class="tieu-de-nguoi-gui">🎧 Gia Hân — Lớp 12H1- Trường THPT Tân Hà (phân hiệu)</div>
+                    <div>Cảm ơn Ngọc Anh vì đã là một phần thanh xuân của tôi. Chúc cậu thi C04 thật bùng nổ và có thanh xuân tuyệt đẹp ở Đà Lạt!</div>
+                </div>
+
+                <div class="muc-luu-but">
+                    <div class="tieu-de-nguoi-gui">🍰 Dương Liễu  — Lớp 12H8 - Trường THPT Tân Hà (phân hiệu)</div>
+                    <div>Mai này lên Đà Lạt học Du lịch rồi thì Ngọc Anh nhớ làm hướng dẫn viên dẫn Liễu với Hân đi ăn sập chợ đêm nhé. Luôn vui vẻ và rạng rỡ nha bạn thân!</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><span class="emote-nghieng-trai">🌲</span> Bài thực hành Tin học 12 – Kỷ yếu lớp 12A8 • Hoàng Ngọc Anh (07/04/2009) <span class="emote-nghieng-phai">🎧</span></p>
+    </footer>
+
+    <script>
+        // Xem trước 3 ảnh cục bộ từ thiết bị người dùng bằng URL.createObjectURL / FileReader
+        var boNhoAnhTam = {};
+        function chonAnhCucBo(inputElement, idTheImg) {
+            if (inputElement.files && inputElement.files[0]) {
+                var tepAnh = inputElement.files[0];
+                var theImg = document.getElementById(idTheImg);
+
+                if (boNhoAnhTam[idTheImg]) {
+                    URL.revokeObjectURL(boNhoAnhTam[idTheImg]);
+                }
+
+                try {
+                    var urlTam = URL.createObjectURL(tepAnh);
+                    boNhoAnhTam[idTheImg] = urlTam;
+                    theImg.src = urlTam;
+                } catch (err) {
+                    var reader = new FileReader();
+                    reader.onload = function(e) {
+                        theImg.src = e.target.result;
+                    };
+                    reader.readAsDataURL(tepAnh);
+                }
+            }
+        }
+
+        // 3 câu ví dụ mẫu khác nhau
+        var cacViDuMau = [
+            "Chúc Hoàng Ngọc Anh sớm trở thành sinh viên Ngành Du lịch Trường Đại học Đà Lạt và dẫn tụi mình đi khám phá khắp phố núi nhé!",
+            "Mong Ngọc Anh lúc nào cũng tìm được thật nhiều quán ngon, nghe thật nhiều bản audio hay và giữ nụ cười tươi tắn như ở 12A8!",
+            "Chúc cô bạn khối C04 ôn luyện Toán – Văn – Địa thật suôn sẻ, tự tin vượt vũ môn với điểm số thật cao!"
+        ];
+
+        // Chèn câu gợi ý vào ô nhập để người dùng chỉnh sửa lại theo ý riêng
+        function chenGoiY(chiSo) {
+            var oLoiChuc = document.getElementById("loi-chuc");
+            var hopThongBao = document.getElementById("thong-bao-luu-but");
+            oLoiChuc.value = cacViDuMau[chiSo];
+            oLoiChuc.focus();
+            hopThongBao.textContent = "Đã điền câu ví dụ tham khảo — hãy chỉnh sửa thêm lời riêng của bạn trước khi bấm Gửi lưu bút nhé!";
+        }
+
+        // Chuẩn hóa văn bản để kiểm tra không trùng lặp y nguyên ví dụ mẫu
+        function chuanHoaVanBan(chuoi) {
+            return chuoi.toLowerCase().replace(/[.,!?;:"'()–\-]/g, " ").replace(/\s+/g, " ").trim();
+        }
+
+        var cacViDuChuanHoa = cacViDuMau.map(chuanHoaVanBan);
+
+        // Kiểm tra validation chặt chẽ khi gửi biểu mẫu lưu bút
+        document.getElementById("form-luu-but").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            var tenNguoiGui = document.getElementById("ten-nguoi-gui").value.trim();
+            var loiChuc = document.getElementById("loi-chuc").value.trim();
+            var hopThongBao = document.getElementById("thong-bao-luu-but");
+
+            if (!tenNguoiGui || !loiChuc) {
+                hopThongBao.textContent = "Vui lòng nhập đầy đủ Tên người gửi và Lời chúc trước khi gửi nhé!";
+                return;
+            }
+
+            if (loiChuc.length < 12) {
+                hopThongBao.textContent = "Lời chúc hơi ngắn (cần ít nhất 12 ký tự). Hãy viết thêm đôi lời gửi Ngọc Anh nhé!";
+                return;
+            }
+
+            var loiChucChuan = chuanHoaVanBan(loiChuc);
+            if (cacViDuChuanHoa.indexOf(loiChucChuan) !== -1) {
+                hopThongBao.textContent = "Lời chúc đang trùng lặp y nguyên với câu ví dụ mẫu! Bạn hãy chỉnh sửa hoặc tự viết lời chúc riêng của mình nhé.";
+                return;
+            }
+
+            hopThongBao.textContent = "";
+
+            var mucMoi = document.createElement("div");
+            mucMoi.className = "muc-luu-but";
+
+            var tieuDe = document.createElement("div");
+            tieuDe.className = "tieu-de-nguoi-gui";
+            tieuDe.textContent = "💌 " + tenNguoiGui;
+
+            var noiDung = document.createElement("div");
+            noiDung.textContent = loiChuc;
+
+            mucMoi.appendChild(tieuDe);
+            mucMoi.appendChild(noiDung);
+
+            var danhSach = document.getElementById("danh-sach-luu-but");
+            danhSach.insertBefore(mucMoi, danhSach.firstChild);
+
+            document.getElementById("form-luu-but").reset();
+        });
+    </script>
+
+</body>
+</html>
